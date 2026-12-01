@@ -5,8 +5,7 @@ Welcome to the Baseball Score Bug project!
 
 Instructions:
 1. Unzip the zip file and choose "Extract All"
-- If downloading from Releases, simply download and run
-3. Open the folder and double click "Scorebug.exe"
+2. Open the folder and double click "Scorebug.exe"
 
 Keybinds to operate score bug:
 S -> strike (3 strikes = out)
